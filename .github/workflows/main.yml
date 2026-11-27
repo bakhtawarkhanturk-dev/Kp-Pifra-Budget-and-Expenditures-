@@ -1,5 +1,46 @@
 
-      - name: Find APK
+name: KPK PIFRA APK Build
+
+on:
+  workflow_dispatch:
+  push:
+    branches:
+      - main
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Setup Java
+        uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: '17'
+
+      - name: Setup Gradle
+        uses: gradle/actions/setup-gradle@v4
+        with:
+          gradle-version: '9.3.1'
+
+      - name: Find Project
         run: |
-          echo "Searching for APK..."
-          find . -type f -name "*.apk"
+          find . -maxdepth 5 -type f \( -name settings.gradle.kts -o -name settings.gradle \)
+          echo "Checking root:"
+          ls -la
+
+      - name: Build APK
+        run: gradle assembleDebug --stacktrace
+
+      - name: Locate APK
+        run: find . -type f -name "*.apk"
+
+      - name: Upload APK
+        uses: actions/upload-artifact@v4
+        with:
+          name: KPK-PIFRA-APK
+          path: "**/build/outputs/apk/debug/*.apk"
+          if-no-files-found: warn
