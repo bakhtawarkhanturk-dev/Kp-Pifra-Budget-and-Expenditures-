@@ -39,10 +39,16 @@ jobs:
           echo "PROJECT_DIR=$PROJECT_DIR" >> $GITHUB_ENV
           echo "Project found: $PROJECT_DIR"
 
-      - name: Build Debug APK
+      
+      - name: Check Project Files
         run: |
-          cd "$PROJECT_DIR"
-          gradle assembleDebug --stacktrace
+          echo "CURRENT DIRECTORY"
+          pwd
+          echo "ROOT FILES"
+          ls -la
+          echo "GRADLE FILES"
+          find . -maxdepth 5 -type f \( -name "settings.gradle.kts" -o -name "build.gradle.kts" \)
+
 
       - name: Upload APK
         uses: actions/upload-artifact@v4
