@@ -1,0 +1,37 @@
+<resources>
+    <string name="app_name">KPK PIFRA</string>
+    <string name="header_title">KPK PIFRA</string>
+    <string name="header_subtitle">Government of Khyber Pakhtunkhwa, Peshawar</string>
+    <string name="footer_attribution">Powered by Bakhtawar Khan</string>
+
+    <string name="status_online">Connected</string>
+    <string name="status_offline">Offline</string>
+
+    <string name="dashboard_section_services">Official Services &amp; Tools</string>
+    <string name="dashboard_section_subtitle">Select a service card to open the verified portal or utility.</string>
+
+    <string name="card_monthly_budget_title">Monthly Budget Details</string>
+    <string name="card_monthly_budget_desc">Access live DDO &amp; monthly budget allocations on the official PIFRA portal.</string>
+    <string name="card_monthly_budget_badge">Official Web Portal</string>
+
+    <string name="card_gmail_reg_title">Gmail Registration</string>
+    <string name="card_gmail_reg_desc">Employee email registration instructions and configurable official registration link.</string>
+    <string name="card_gmail_reg_badge">Guidance &amp; Portal</string>
+
+    <string name="card_position_code_title">Position Code Check</string>
+    <string name="card_position_code_desc">Verify an employee position code via your configured official PIFRA URL or API.</string>
+    <string name="card_position_code_badge">Verified Lookup</string>
+
+    <string name="card_pension_calc_title">Pension Calculator</string>
+    <string name="card_pension_calc_desc">Calculate gross, commuted, and net monthly pension with configurable KPK rules.</string>
+    <string name="card_pension_calc_badge">Configurable Rules</string>
+
+    <string name="cd_kpk_crest">Government of Khyber Pakhtunkhwa Emblem</string>
+    <string name="cd_back">Navigate back</string>
+    <string name="cd_refresh">Refresh page</string>
+    <string name="cd_web_back">Go back in browser</string>
+    <string name="cd_open_external">Open in external browser</string>
+
+    <string name="error_no_internet">No internet connection detected. Please check Wi-Fi or mobile data and try again.</string>
+    <string name="error_invalid_url">Please enter a valid HTTPS or HTTP URL starting with https:// or http://.</string>
+</resources>

@@ -1,0 +1,6 @@
+{
+  "name": "KPK PIFRA",
+  "description": "KPK PIFRA government dashboard for Monthly Budget Details, Gmail Registration guidance, Position Code Check, and configurable Pension Calculator.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
